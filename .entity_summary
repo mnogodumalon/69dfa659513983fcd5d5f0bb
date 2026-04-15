@@ -1,0 +1,1 @@
+- Zahleneingabe (zahleneingabe): bezeichnung[string/text], wert[number], einheit[string/text], kategorie[lookup/select], datum[date/date], anmerkung[string/textarea]
